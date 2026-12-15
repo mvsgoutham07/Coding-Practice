@@ -2,7 +2,8 @@
 #include <stdio.h>
 int main()
 {
-	int n, i, sum = 0, avg;
+	int n, i, sum = 0;
+	float avg;
 	printf("Enter array size : ");
 	scanf("%d", &n);
 	int arr[n];
@@ -13,6 +14,6 @@ int main()
 		sum += arr[i];
 	}
 	avg = sum/n;
-	printf("Sum : %d, Average : %d", sum, avg);
+	printf("Sum : %d, Average : %.2f", sum, avg);
 	return 0;
 }
